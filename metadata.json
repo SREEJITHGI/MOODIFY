@@ -1,0 +1,7 @@
+{
+  "name": "Moodify",
+  "description": "A Spotify-themed app that detects your mood using your camera and recommends personalized music playlists.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
